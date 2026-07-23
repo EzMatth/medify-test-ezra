@@ -67,6 +67,8 @@
                                 </form>
                             </div>
                         </li>
+                        <li class="nav-item"><a class="nav-link" href="{{ url('/master-items') }}">Master Items</a></li>
+                        <li class="nav-item"><a class="nav-link" href="{{ url('/kategori') }}">Kategori</a></li>
                         @endguest
                     </ul>
                 </div>

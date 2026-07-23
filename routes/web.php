@@ -31,3 +31,14 @@ Route::get('/master-items/delete/{id}', [App\Http\Controllers\MasterItemsControl
 
 
 Route::get('/master-items/update-random-data', [App\Http\Controllers\MasterItemsController::class, 'updateRandomData']);
+
+//soal 4
+Route::get('/kategori', [App\Http\Controllers\KategoriController::class, 'index']);
+Route::get('/kategori/search', [App\Http\Controllers\KategoriController::class, 'search']);
+Route::get('/kategori/form/{method}/{id?}', [App\Http\Controllers\KategoriController::class, 'formView']);
+Route::post('/kategori/form/{method}/{id?}', [App\Http\Controllers\KategoriController::class, 'formSubmit']);
+Route::get('/kategori/view/{id}', [App\Http\Controllers\KategoriController::class, 'singleView']);
+Route::get('/kategori/delete/{id}', [App\Http\Controllers\KategoriController::class, 'delete']);
+Route::get('/kategori/{id}/print', [App\Http\Controllers\KategoriController::class, 'printPdf']); 
+
+Route::get('/master-items/export', [App\Http\Controllers\MasterItemsController::class, 'exportExcel']);

@@ -1,11 +1,18 @@
-<form method="POST">
+<form method="POST" action="{{ url('master-items/form/'.$method.'/'.($item->id ?? '')) }}" enctype="multipart/form-data">
     @csrf
-    @if($method == 'edit')
+    ...
+    <div class="mb-3">
+        <label>Foto</label>
+        <input type="file" name="foto" class="form-control" accept="image/*">
+        @if(!empty($item['foto']))
+            <img src="{{ asset('storage/'.$item['foto']) }}" width="120" class="mt-2">
+        @endif
+    </div>
+
     <div class="form-group">
         <label>Kode Barang</label>
         <input type="text" class="form-control" name="kode_barang" required readonly value="{{$item->kode ?? ''}}">
     </div>
-    @endif
 
     <div class="form-group">
         <label>Nama</label>

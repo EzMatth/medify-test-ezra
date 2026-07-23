@@ -15,6 +15,7 @@
                     @include('master_items.index.table')
                 </div>
             </div>
+            
         </div>
     </div>
 </div>
